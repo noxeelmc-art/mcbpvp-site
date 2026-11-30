@@ -594,3 +594,101 @@ body::after{animation:none;opacity:.6}
 .num{font:600 15px Outfit;font-variant-numeric:tabular-nums;color:#dfe4f7}
 .lbg{display:flex;align-items:center;justify-content:center;gap:6px}
 @media (max-width:600px){.lbh,.lbr{grid-template-columns:36px minmax(0,1fr) 64px 48px;padding:0 10px}.hm{display:none!important}.lbn{font-size:16px}.lbp .av{width:34px;height:34px}}
+/* ===== v7: unslop pass (direction: competitive, exact, gritty; world = Minecraft dimensions; signature = inventory slots) ===== */
+:root{--bg:#090b12;--card:#0e111a;--raise:#141824;--line:#1d2230;--tx:#eceef4;--mut:#8a90a2;--dim:#5c6273;--red:#e5303f;--e:cubic-bezier(.2,.8,.2,1)}
+body{background:var(--bg)!important}
+body::before,body::after{display:none!important}
+/* type: one interface family, display weight 600, pixel font only for gamertags */
+body{font-family:Inter,system-ui,sans-serif}
+h1,h2,h3,.gt,.sech,.lmh,.m2,.sht,.cen2h h1,.step h2,.hxt,.tnm,.n2{font-weight:600!important;letter-spacing:-.01em}
+.gt{font:600 22px Outfit!important;color:var(--tx)!important;text-shadow:none!important;text-align:left;margin:0 0 16px!important}
+.sech{font:600 17px Outfit!important;margin:24px 0 12px!important}
+.sech::before{box-shadow:none!important;height:14px!important;width:3px!important}
+.lmh{font:600 16px Outfit!important}
+.cen2h h1{font-size:28px!important}
+.shk,.hxk,.kick{letter-spacing:.02em!important;text-transform:none!important;font:500 13px Inter!important;color:#c9ced9!important}
+.tab,.m1,.bh2,.csel span,.sgh,.kgh,.tkl,.lbh,.sec{text-transform:none!important;letter-spacing:0!important}
+.m1{font:500 12px Inter!important;color:var(--mut)!important}
+.sec{font:600 13px Inter!important;color:var(--mut)!important}
+.num,.lbn,.shs b,.tiles b,.cmst b{font-variant-numeric:tabular-nums}
+.shs b{font-weight:600!important}.lbn{font-weight:600!important}
+/* quiet chrome: no glows, no spinning borders */
+.pill img{filter:none!important}
+.reg{box-shadow:none!important;background:var(--red)!important}
+.reg svg{width:20px;height:20px}
+.tab.on::before{display:none!important}
+.tq1{box-shadow:none!important}
+.k span,.k:not(.no) span{text-shadow:none!important}
+.tl5,.tl6{box-shadow:none!important}
+.tbi.on svg{filter:none!important}
+.hero .nm.big,.mh .nm{text-shadow:0 2px 10px rgba(0,0,0,.7)!important}
+.btr{box-shadow:none!important}
+.dcb{box-shadow:none!important}
+.promo{box-shadow:none!important}
+/* spacing: 4px grid, one panel recipe */
+.panel{border-radius:16px!important;padding:20px!important;margin-bottom:16px!important;background:var(--card)!important;border-color:var(--line)!important}
+nav{border-color:var(--line)!important;background:var(--card)!important}
+.sb{margin:12px 0 16px!important;border-radius:12px!important;padding:12px 16px!important;background:var(--card)!important}
+.row{border-radius:12px!important;padding:12px 16px!important;margin-bottom:8px!important;background:var(--raise)!important;border-color:var(--line)!important}
+.front,.back{border-radius:16px!important}
+.sh,.lbt,.mbn,.hero,.mdl{border-radius:16px!important}
+.mbn{margin-bottom:12px!important}
+/* kit tabs: item slot + label */
+.tabs{gap:8px!important;padding-bottom:12px!important}
+.tab{height:76px!important;border-radius:12px!important;background:var(--card)!important;border:1px solid var(--line)!important;font:500 12px Inter!important;color:var(--mut)!important;gap:8px!important;transition:background-color .15s,color .15s,border-color .15s}
+.tab img,.tab svg{width:24px!important;height:24px!important}
+@media (hover:hover){.tab:hover{color:var(--tx)!important;background:var(--raise)!important;transform:none!important}}
+.tab.on{color:var(--tx)!important;background:var(--raise)!important;border-color:color-mix(in srgb,var(--ac) 55%,var(--line))!important;box-shadow:inset 0 -2px 0 var(--ac)}
+/* signature: tiers sit in Minecraft inventory slots */
+.k,.k:not(.no){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;display:flex;flex-direction:column;align-items:center;gap:4px}
+.k img{width:40px!important;height:40px!important;margin:0!important;padding:7px;box-sizing:border-box;background:#1a1e2a;border:2px solid;border-color:#06070b #2c3244 #2c3244 #06070b;image-rendering:pixelated}
+.k span{border:0!important;padding:0!important;font:600 11px Outfit!important;line-height:14px}
+.k.no img{opacity:.35;filter:grayscale(1)}
+.k.no span{color:#3a3f4f!important}
+.k.t1 img{background:#2a2410;border-color:#100c02 #5c4a14 #5c4a14 #100c02}
+.fc .kits{gap:6px!important;margin-top:12px!important}
+.fc .k img{width:36px!important;height:36px!important;padding:6px}
+.kits.pk{grid-template-columns:repeat(auto-fill,minmax(56px,1fr))!important;gap:12px 8px!important}
+.kits.pk .k img{width:48px!important;height:48px!important;padding:9px}
+/* toolbar on the tiers page */
+.tb2{display:flex;gap:8px;margin-bottom:12px;align-items:stretch}
+.tsr{flex:1;display:flex;align-items:center;gap:8px;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--mut)}
+.tsr svg{width:16px;height:16px;flex:none}
+.tsr input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--tx);font:400 14px Inter}
+.tb2 .st{flex:none!important;height:40px;display:flex;align-items:center;padding:0 12px!important;border-radius:10px!important;font:500 12px Inter!important;letter-spacing:0!important;background:var(--card)!important;border-color:var(--line)!important}
+.tbtn{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;transition:color .15s,background-color .15s}
+.tbtn svg{width:18px;height:18px;fill:currentColor}
+.tbtn.on,.tbtn:hover{color:var(--tx);background:var(--raise)}
+@media (max-width:600px){.tb2 .st{display:none!important}}
+.fbar{margin-top:0!important}
+/* moments: dimension scenes behind champions */
+.hero[data-scene],.mdl[data-scene]{position:relative;overflow:hidden;background-color:#05060a!important;background-size:cover!important;background-position:center bottom!important;image-rendering:pixelated;border:1px solid var(--line)!important;min-height:340px}
+.hero[data-scene]::after,.mdl[data-scene]::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,10,.25),rgba(5,6,10,.05) 40%,rgba(5,6,10,.7));pointer-events:none}
+.hero[data-scene]>*,.mdl[data-scene]>*{position:relative;z-index:1}
+.hero .aura,.mdl .aura{display:none!important}
+.spot{position:absolute!important;left:50%;bottom:8%;width:420px;height:420px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,240,200,.22),transparent 70%);z-index:0!important;pointer-events:none}
+.ptx{position:absolute!important;inset:0;z-index:0!important;pointer-events:none;overflow:hidden}
+.ptx i{position:absolute;bottom:-8px;width:4px;height:4px;animation:emb 5s linear infinite}
+.ptx.nether i{background:#ffb24a}
+.ptx.end i{background:#c58bff;width:3px;height:3px}
+@keyframes emb{0%{transform:translateY(0);opacity:0}10%{opacity:.9}100%{transform:translateY(-320px);opacity:0}}
+.ptx.end i{animation-name:endp}
+@keyframes endp{0%{transform:translate(0,0);opacity:0}15%{opacity:.8}100%{transform:translate(12px,-260px);opacity:0}}
+.hero .no{background:#0b0d14cc!important;border-color:#5c4a14!important}
+/* join steps */
+.step{display:flex;gap:16px;align-items:flex-start;background:var(--card)!important;border:1px solid var(--line)!important;border-radius:16px!important;padding:20px!important;margin-top:12px!important}
+.stn{flex:none;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;background:var(--raise);border:1px solid var(--line);font:600 14px Outfit;color:var(--tx)}
+.step.ok .stn{background:#0f2a1a;border-color:#1f5137;color:#4ade80}
+.stb{flex:1;min-width:0}
+.step h2{font:600 18px Outfit!important;margin:4px 0 6px!important}
+.step p{color:var(--mut);margin:0 0 12px;line-height:1.55}
+.step code{font:500 13px ui-monospace,Menlo,monospace;background:var(--raise);border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--tx)}
+.stbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.mut{color:var(--mut)}
+.who2{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.who2 img{width:32px;height:32px;border-radius:50%}
+/* motion: one curve, nothing that loops without reason */
+.live i,.hxk i,.tkl i{animation:none!important}
+.fb,.hd{animation-duration:4.2s!important}
+@media (prefers-reduced-motion:reduce){.ptx{display:none}}
+.tb2 .st b{margin-left:8px!important}
