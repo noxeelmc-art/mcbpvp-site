@@ -814,3 +814,5 @@ body::after{content:'';position:fixed;left:-20%;right:-20%;top:-30vh;height:80vh
 .kglow{background:radial-gradient(closest-side,rgba(190,160,30,.6),rgba(140,115,25,.28) 50%,transparent 100%)!important;width:860px;height:230px}
 .kct2{color:#f5c542!important}
 .kfig .fb{width:120px!important;height:150px!important}
+
+@media (min-width:1400px){.pfgrid{grid-template-columns:240px minmax(0,1fr) 360px}.pfgrid.wide{grid-template-columns:240px minmax(0,1fr)}.skc{height:380px}.skc .fb{width:180px!important;height:225px!important}}
