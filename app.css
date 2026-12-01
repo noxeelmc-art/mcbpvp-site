@@ -638,3 +638,52 @@ body::after{content:'';position:fixed;left:-20%;right:-20%;top:-30vh;height:80vh
 @media (min-width:1100px) and (max-width:1399px){.lhd,.prow{grid-template-columns:84px 76px minmax(0,1fr) 120px 540px}.kt3{width:42px;height:60px}.pkt{gap:6px;flex-wrap:nowrap;justify-content:center;padding:12px 12px 12px 0}}
 @media (min-width:900px){.w[data-pg=profile] #out{max-width:none!important}}
 @media (min-width:1100px){.w[data-pg=profile],.w[data-pg=tiers]{max-width:1600px!important}}
+/* ===== v10: tighter page width, hover arrow, rank-coloured names, stats tab ===== */
+@media (min-width:1100px){.w[data-pg=tiers],.w[data-pg=profile]{max-width:1400px!important}}
+@media (min-width:1400px){.lhd,.prow{grid-template-columns:100px 88px minmax(0,1fr) 150px 640px}}
+.prow{min-height:112px;margin-bottom:12px;transition:background-color .2s,border-color .2s,transform .2s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.prow:hover{transform:translateY(-1px)}}
+.pav .av{width:76px!important;height:76px!important}
+.prk{font-size:30px}
+.pn1 b{font-size:22px}
+.kt3{width:50px;height:66px}
+/* the go-arrow only shows when you point at the bar */
+.pgo{opacity:0;transform:translateX(-8px);transition:opacity .2s,transform .2s cubic-bezier(.2,.8,.2,1)!important}
+.prow:hover .pgo,.prow:focus-visible .pgo{opacity:1;transform:none}
+/* gamertag colour by rank */
+.pfname{color:#eef1f8}.pfname.rk1{color:#f5c542}.pfname.rk2{color:#d3dcf0}.pfname.rk3{color:#f0944a}
+/* stats tab */
+.skbar{display:flex;align-items:center;gap:8px;padding:12px;background:#0f1326;border:1px solid #1d2440;border-radius:14px;margin-bottom:16px}
+.skn{flex:none;width:36px;height:56px;border-radius:8px;background:#0a0d1a;border:1px solid #1d2440;color:#c6cbe0;font-size:22px;cursor:pointer}
+.sks{flex:1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+.sks::-webkit-scrollbar{display:none}
+.sks button{flex:0 0 96px;height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:10px;background:#0a0d1a;border:1px solid #1d2440;color:#c6cbe0;font:600 11px Outfit;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;scroll-snap-align:start;transition:border-color .15s,color .15s}
+.sks button img,.sks button svg{width:22px;height:22px;object-fit:contain;fill:currentColor}
+.sks button.on{border-color:#c9a227;color:#fff;box-shadow:inset 0 -2px 0 #f5c542}
+.sst{display:flex;gap:24px;border-bottom:1px solid #1d2440;margin-bottom:20px}
+.sst button{display:inline-flex;align-items:center;gap:8px;background:none;border:0;border-bottom:2px solid transparent;padding:12px 2px;color:#aab3cf;font:500 15px Inter;cursor:pointer;margin-bottom:-1px}
+.sst button svg{width:18px;height:18px;fill:currentColor}
+.sst button.on{color:#f5c542;border-bottom-color:#f5c542}
+.sbox{background:#0a0d1a;border:1px solid #1d2440;border-radius:14px;padding:24px}
+.sbox.big{margin-bottom:16px}
+.sbl{color:#aab3cf;font:500 14px Inter;margin-bottom:12px}
+.srec{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.srec small{display:block;color:#8a90a2;font-size:13px;margin-bottom:4px}
+.srec b{font:600 44px Outfit;font-variant-numeric:tabular-nums;line-height:1.1}
+.srec b.wr{color:#4ade80}
+.sbar2{height:6px;border-radius:6px;background:#1d2440;margin-top:18px;overflow:hidden}
+.sbar2 i{display:block;height:100%;background:#4ade80;border-radius:6px}
+.snote{margin:10px 0 0;color:#6b7290;font-size:12px}
+.sgrid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.srow{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-bottom:1px solid #151a2e}
+.srow:last-child{border:0}
+.srow span{color:#aab3cf;font-size:14px}.srow b{font:600 24px Outfit;font-variant-numeric:tabular-nums}
+.srv{display:flex;flex-direction:column;gap:8px}
+.srvr{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:12px 16px;background:#0a0d1a;border:1px solid #1d2440;border-radius:12px;cursor:pointer}
+.srvr .av{width:40px;height:40px;border-width:2px}
+.srvr span{color:#8a90a2;font-size:13px}
+.srvr .rec em{font-style:normal;font-weight:600}.srvr .w{color:#4ade80}.srvr .l{color:#ff7b86}
+@media (max-width:899px){.srec b{font-size:30px}.sgrid2{grid-template-columns:1fr}.sks button{flex-basis:84px}}
+
+.pfgrid.wide{grid-template-columns:280px minmax(0,1fr)}
+@media (max-width:899px){.pfgrid.wide{grid-template-columns:1fr}}
