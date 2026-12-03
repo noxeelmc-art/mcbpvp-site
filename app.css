@@ -895,3 +895,11 @@ body::before,body::after{display:none!important}
 
 @keyframes kcyc{0%{opacity:0;transform:translateY(-46%) scale(.92)}1.5%,9%{opacity:1;transform:translateY(-50%) scale(1)}10.5%,100%{opacity:0;transform:translateY(-54%) scale(1.04)}}
 .fart{opacity:.85!important}
+/* v18: logo box breaks out of the bar on the left, like mcpvp's centre box */
+@media (min-width:1200px){
+ nav{overflow:visible!important;height:60px!important;padding:0 16px 0 0!important;margin-top:16px}
+ nav .pill,.pill{align-self:center;height:84px;margin:-12px 24px -12px 0!important;padding:0 28px!important;display:flex!important;align-items:center;border-radius:10px!important;background:#070912!important;border:1px solid #232b4d!important;box-shadow:0 8px 24px rgba(0,0,0,.45)!important}
+ nav .pill img,.pill img{height:40px!important}
+}
+
+@media (min-width:1200px){nav{margin-bottom:24px!important}}
