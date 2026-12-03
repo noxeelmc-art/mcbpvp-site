@@ -903,3 +903,7 @@ body::before,body::after{display:none!important}
 }
 
 @media (min-width:1200px){nav{margin-bottom:24px!important}}
+/* v19: search bar only on Home and profiles; sharp logo box */
+.w .sb{display:none!important}
+.w[data-pg=home] .sb,.w[data-pg=profile] .sb{display:flex!important}
+.pill,nav .pill{border-radius:0!important}
