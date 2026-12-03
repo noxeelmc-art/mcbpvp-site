@@ -823,3 +823,33 @@ body::after{content:'';position:fixed;left:-20%;right:-20%;top:-30vh;height:80vh
 .laurel.l{left:calc(50% - 440px)!important}.laurel.r{right:calc(50% - 440px)!important}
 .hm .pod{max-width:560px!important}
 .t45{max-width:420px}
+/* ===== v16: unslop polish pass =====
+   direction: competitive, exact, a little proud | world: night-time Minecraft arena
+   moments: the #1 podium and kit champion | signature: tier tags (HT1..LT5) in their tier colour */
+/* colour: one navy ramp, no washes behind content */
+body{background:#0a0d18!important}
+body::before,body::after{display:none!important}
+/* motion: stop everything that loops without meaning (breathing skins and the loading spinner stay) */
+.shine::after,.tl4::after,.tl5::after,.tl6::after,.ttl.lg::after,.btr::after,.tq1 .tqh::after,.kg::after,.sx,.ptc,.aura{animation:none!important;display:none!important}
+.c1,.fc.g1 .front,.hero,.mdl,.mic img,.hxbg,.ed,.ln,.tab.on::before{animation:none!important}
+.tab.on::before{display:none!important}
+.live i,.tch.live i,.hxk i,.tkl i{animation:none!important;box-shadow:none!important}
+/* colour: no coloured glows on chrome */
+.reg,.dcb,.promo,.btr,.vp,.tbi.on svg,.pill img,.k:not(.no) span{box-shadow:none!important;filter:none!important;text-shadow:none!important}
+.tl5,.tl6{box-shadow:none!important}
+.c1{box-shadow:0 0 0 1px #7a6417,0 16px 40px rgba(0,0,0,.45)!important}
+.hero .nm.big,.mh .nm{text-shadow:0 2px 8px rgba(0,0,0,.6)!important}
+.hm .gt{text-shadow:none!important;color:#f5c542!important}
+/* no gradient text */
+.hxt em,.cmvs b{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#ff4654!important;animation:none!important}
+.cmvs b{color:#c9ced9!important}
+/* type: sentence case outside the leaderboard tables */
+.csel span,.sec,.m1,.bh2,.chip,.kick,.hxk,.shk{text-transform:none!important;letter-spacing:.01em!important}
+/* spacing: one panel recipe on the 4px grid */
+.panel{border-radius:16px;padding:20px}
+.row,.lmr,.tnc,.sc,.card{border-radius:12px}
+.sech{margin:24px 4px 12px!important}
+/* motion: hover is a colour step, presses a tiny scale; one curve */
+.row,.tnc,.sc,.card,.col,.kg,.fcard{transition:background-color .15s cubic-bezier(.2,.8,.2,1),border-color .15s cubic-bezier(.2,.8,.2,1),transform .15s cubic-bezier(.2,.8,.2,1)!important}
+@media (hover:hover){.row:hover,.tnc:hover,.sc:hover,.card:hover,.kg:hover,.fcard:hover{transform:none!important}.col:hover{transform:translateY(-2px)!important}}
+:focus-visible{outline:2px solid #8fa0ff!important;outline-offset:2px}
