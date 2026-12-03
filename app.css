@@ -816,3 +816,10 @@ body::after{content:'';position:fixed;left:-20%;right:-20%;top:-30vh;height:80vh
 .kfig .fb{width:120px!important;height:150px!important}
 
 @media (min-width:1400px){.pfgrid{grid-template-columns:240px minmax(0,1fr) 360px}.pfgrid.wide{grid-template-columns:240px minmax(0,1fr)}.skc{height:380px}.skc .fb{width:180px!important;height:225px!important}}
+/* v15: detailed gold laurels, slightly transparent with a soft glow */
+.laurel{opacity:.82!important;filter:drop-shadow(0 0 10px rgba(240,190,60,.45)) drop-shadow(0 0 26px rgba(224,162,28,.25))!important;width:180px!important;height:330px!important;top:76px!important}
+.laurel.l{left:calc(50% - 480px)!important}.laurel.r{right:calc(50% - 480px)!important}
+.laurel{opacity:.7!important;width:160px!important;height:290px!important;top:96px!important}
+.laurel.l{left:calc(50% - 440px)!important}.laurel.r{right:calc(50% - 440px)!important}
+.hm .pod{max-width:560px!important}
+.t45{max-width:420px}
